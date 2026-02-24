@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv/Scripts/python main.py)",
+      "Bash(venv/Scripts/pip show google-genai google-generativeai)",
+      "Bash(venv/Scripts/pip install google-genai -q)",
+      "Bash(venv/Scripts/python -c \":*)"
+    ]
+  }
+}
